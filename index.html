@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Roblox Profile — Join Server</title>
+
+  <!-- Replace this URL with the final hosted page URL after you upload it -->
+  <meta property="og:url" content="https://your-hosted-page-url.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://www.roblox.com/headshot-thumbnail/image?userId=1513371479&width=420&height=420&format=png" />
+  <meta property="og:title" content="PlayerName (1513371479) — Roblox Profile" />
+  <meta property="og:description" content="Profile preview — click Join Server to connect to the Roblox server." />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <style>
+    :root { --bg:#f2f4f8; --card:#fff; --accent:#1f8ef1; --muted:#667085; }
+    body { font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial; background:var(--bg); margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px; }
+    .card { width:360px; background:var(--card); border-radius:12px; padding:20px; box-shadow:0 8px 30px rgba(20,30,40,0.08); text-align:center; }
+    .avatar { width:96px; height:96px; object-fit:cover; border-radius:12px; display:block; margin:0 auto 12px; }
+    .username { font-size:20px; font-weight:700; margin:6px 0; }
+    .meta { color:var(--muted); font-size:13px; margin-bottom:14px; }
+    .fake-link { color:var(--accent); font-size:13px; text-decoration:underline; cursor:default; user-select:text; display:block; margin-bottom:18px; }
+    .btn { display:inline-block; padding:10px 16px; border-radius:10px; background:var(--accent); color:white; text-decoration:none; font-weight:700; box-shadow:0 8px 18px rgba(31,142,241,0.18); }
+    .note { font-size:12px; color:#8b95a6; margin-top:12px; }
+    .small { font-size:12px; color:#98a2b3; margin-top:8px; }
+  </style>
+</head>
+<body>
+  <div class="card" role="region" aria-label="Roblox-like profile card">
+    <!-- Avatar -->
+    <img class="avatar" src="https://www.roblox.com/headshot-thumbnail/image?userId=1513371479&width=420&height=420&format=png" alt="Avatar">
+    <div class="username">PlayerName (1513371479)</div>
+
+    <!-- Looks like a link but is plain text -->
+    <div class="fake-link" aria-hidden="true">
+      https://www.roblox.com/users/1513371479/profile?friendshipSourceType=PlayerSearch
+    </div>
+
+    <!-- Honest Join server button -->
+    <a class="btn" href="https://www.roblox.com/share?code=fd3b981ab0126340b4b5163afcbaf918&type=Server" target="_blank" rel="noopener noreferrer">
+      Join Server
+    </a>
+
+    <div class="note">This page previews the profile. Click <strong>Join Server</strong> to open the Roblox server link.</div>
+    <div class="small">Host this page and paste the URL in Discord to get the profile-like embed.</div>
+  </div>
+</body>
+</html>
